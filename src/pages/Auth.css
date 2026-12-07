@@ -1,0 +1,124 @@
+.sz-auth {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  max-width: 980px;
+  margin: clamp(12px, 3vw, 32px) auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.sz-auth__banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: clamp(28px, 4vw, 48px);
+  background: linear-gradient(155deg, #24133d 0%, #4b1d92 100%);
+  color: var(--text-on-dark);
+}
+
+.sz-auth__brand {
+  align-self: start;
+  color: var(--text-on-dark);
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+.sz-auth__banner h2 {
+  margin: 8px 0 0;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.sz-auth__banner p {
+  margin: 0;
+  color: var(--text-on-dark-muted);
+  line-height: 1.6;
+}
+
+.sz-auth__notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.8rem;
+  color: var(--text-on-dark-muted);
+}
+
+.sz-auth__notice svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.sz-auth__card {
+  padding: clamp(24px, 4vw, 44px);
+  display: grid;
+  gap: 14px;
+  align-content: center;
+}
+
+.sz-auth__card h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: var(--text-primary);
+}
+
+.sz-auth__sub {
+  margin: 0 0 4px;
+  color: var(--text-muted);
+  font-size: 0.925rem;
+}
+
+.sz-auth__form {
+  display: grid;
+  gap: 14px;
+}
+
+.sz-pass-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.sz-pass-toggle:hover {
+  color: var(--brand-600);
+}
+
+.sz-auth__options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sz-auth__footer {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.sz-auth__footer a {
+  font-weight: 650;
+}
+
+@media (max-width: 768px) {
+  .sz-auth {
+    grid-template-columns: 1fr;
+  }
+}

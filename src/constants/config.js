@@ -1,0 +1,37 @@
+export const APP_CONFIG = {
+  brandName: "ShopZone",
+  tagline: "Modern essentials for tech, lifestyle, and everyday living.",
+  apiBaseUrl: import.meta.env.VITE_API_BASE_URL || "",
+  currencyCode: "INR",
+  currencySymbol: "₹",
+  locale: "en-IN",
+  supportEmail: "support@shopzone.example",
+  supportHours: "Monday – Saturday, 9:00 AM – 6:00 PM IST",
+  maxCartQuantity: 10,
+  recentlyViewedLimit: 8,
+  productsPerPage: 12,
+  storageKeys: {
+    cart: "shopzone_cart",
+    wishlist: "shopzone_wishlist",
+    orders: "shopzone_orders",
+    user: "shopzone_user_session",
+    addresses: "shopzone_saved_addresses",
+    recentlyViewed: "shopzone_recently_viewed",
+    newsletter: "shopzone_newsletter_subscribed",
+    adminDraftCatalog: "shopzone_admin_draft_products",
+  },
+  paymentMethods: [
+    {
+      id: "cod",
+      label: "Cash on Delivery",
+      description: "Pay in cash or UPI upon delivery when your order arrives.",
+      enabled: true,
+    },
+    {
+      id: "online",
+      label: "Cards, UPI & NetBanking",
+      description: "Requires live payment gateway integration on the backend.",
+      enabled: false,
+    },
+  ],
+};

@@ -1,0 +1,227 @@
+.sz-admin {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  min-height: 100dvh;
+  background: var(--bg-page);
+}
+
+.sz-admin__sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 16px;
+  background: var(--bg-surface);
+  border-right: 1px solid var(--border-subtle);
+}
+
+.sz-admin__brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.sz-admin__badge {
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  background: var(--brand-50);
+  color: var(--brand-700);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.sz-admin__nav {
+  display: grid;
+  gap: 4px;
+}
+
+.sz-admin__nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sz-admin__nav-btn:hover {
+  background: var(--bg-page);
+  color: var(--brand-700);
+}
+
+.sz-admin__nav-btn.is-active {
+  background: var(--brand-50);
+  color: var(--brand-700);
+}
+
+.sz-admin__back {
+  margin-top: auto;
+}
+
+.sz-admin__main {
+  padding: clamp(18px, 3vw, 32px);
+  min-width: 0;
+}
+
+.sz-admin__section {
+  display: grid;
+  gap: 18px;
+}
+
+.sz-admin__section h1 {
+  margin: 0;
+  font-size: 1.65rem;
+}
+
+.sz-admin__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sz-admin__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.sz-admin__stat,
+.sz-admin__card {
+  padding: 18px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-xs);
+}
+
+.sz-admin__stat {
+  display: grid;
+  gap: 6px;
+}
+
+.sz-admin__stat small {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.sz-admin__stat strong {
+  font-size: 1.45rem;
+  color: var(--brand-700);
+}
+
+.sz-admin__card h2 {
+  margin: 0 0 14px;
+  font-size: 1.1rem;
+}
+
+.sz-admin__toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 12px;
+}
+
+.sz-admin__table-wrap {
+  overflow-x: auto;
+}
+
+.sz-admin__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.sz-admin__table th,
+.sz-admin__table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+}
+
+.sz-admin__table th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.sz-admin__prod-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sz-admin__thumb {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  border-radius: var(--radius-xs);
+  background: var(--bg-page);
+  padding: 2px;
+}
+
+.sz-admin__row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.sz-admin__settings-dl {
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.sz-admin__settings-dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.sz-admin__settings-dl dt {
+  font-weight: 600;
+}
+
+.sz-admin__settings-dl dd {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+  .sz-admin {
+    grid-template-columns: 1fr;
+  }
+
+  .sz-admin__sidebar {
+    border-right: 0;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .sz-admin__nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .sz-admin__nav-btn {
+    width: auto;
+  }
+
+  .sz-admin__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sz-admin__toolbar {
+    grid-template-columns: 1fr;
+  }
+}

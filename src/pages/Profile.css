@@ -1,0 +1,285 @@
+.sz-account-hero {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 34px);
+  margin-bottom: 24px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #24133d 0%, #431887 100%);
+  color: var(--text-on-dark);
+}
+
+.sz-account-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.sz-account-hero__eyebrow {
+  margin: 0 0 2px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-on-dark-muted);
+}
+
+.sz-account-hero h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+}
+
+.sz-account-hero__email {
+  margin: 4px 0 0;
+  color: var(--text-on-dark-muted);
+  font-size: 0.92rem;
+}
+
+.sz-account-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.sz-account-sidebar {
+  padding: 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+}
+
+.sz-account-nav {
+  display: grid;
+  gap: 4px;
+}
+
+.sz-account-nav__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sz-account-nav__item:hover {
+  background: var(--bg-page);
+  color: var(--brand-700);
+}
+
+.sz-account-nav__item.is-active {
+  background: var(--brand-50);
+  color: var(--brand-700);
+}
+
+.sz-account-nav__item.is-logout {
+  margin-top: 6px;
+  border-top: 1px solid var(--border-subtle);
+  color: var(--danger-600);
+}
+
+.sz-account-panel {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-xs);
+}
+
+.sz-account-panel h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.sz-account-panel__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sz-account-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sz-stat-card {
+  display: grid;
+  gap: 4px;
+  padding: 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sz-stat-card:hover {
+  border-color: var(--brand-300);
+  background: var(--brand-50);
+}
+
+.sz-stat-card strong {
+  font-size: 1.6rem;
+  color: var(--brand-700);
+}
+
+.sz-stat-card span {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.sz-account-details-box {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+}
+
+.sz-account-details-box h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.sz-account-details-box dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.sz-account-details-box dt {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.sz-account-details-box dd {
+  margin: 3px 0 0;
+  font-weight: 600;
+}
+
+.sz-account-form,
+.sz-addr-form {
+  display: grid;
+  gap: 14px;
+  max-width: 560px;
+}
+
+.sz-addr-form {
+  max-width: none;
+  padding: 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+}
+
+.sz-addr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.sz-addr-card {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+}
+
+.sz-addr-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sz-pill-brand {
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: var(--brand-50);
+  color: var(--brand-700);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.sz-addr-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.sz-addr-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.sz-account-empty-msg {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.sz-settings-list {
+  display: grid;
+  gap: 12px;
+}
+
+.sz-setting-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+}
+
+.sz-setting-row p {
+  margin: 4px 0 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 860px) {
+  .sz-account-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sz-account-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .sz-account-details-box dl,
+  .sz-addr-grid {
+    grid-template-columns: 1fr;
+  }
+}

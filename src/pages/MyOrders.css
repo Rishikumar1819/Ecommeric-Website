@@ -1,0 +1,144 @@
+.sz-orders-list {
+  display: grid;
+  gap: 16px;
+}
+
+.sz-order-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-xs);
+  overflow: hidden;
+}
+
+.sz-order-card__head,
+.sz-order-card__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--bg-page);
+}
+
+.sz-order-card__head h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.sz-order-card__head p {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.sz-order-card__head-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sz-order-status {
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background: var(--brand-50);
+  color: var(--brand-700);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.sz-order-card__items {
+  display: grid;
+}
+
+.sz-order-item {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.sz-order-item__img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: var(--radius-xs);
+  background: var(--bg-page);
+  padding: 4px;
+}
+
+.sz-order-item__meta h3 {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.sz-order-item__meta p {
+  margin: 3px 0 0;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.sz-order-item__total {
+  font-size: 0.98rem;
+}
+
+.sz-order-card__foot {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.sz-order-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.sz-order-card__grand {
+  font-size: 1.05rem;
+  color: var(--brand-700);
+}
+
+/* Modal */
+.sz-order-modal {
+  display: grid;
+  gap: 16px;
+}
+
+.sz-order-modal__meta p,
+.sz-order-modal__addr p {
+  margin: 0 0 4px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.sz-order-modal__addr,
+.sz-order-modal__timeline {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+}
+
+.sz-order-modal h3 {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+}
+
+.sz-order-modal__item,
+.sz-order-modal__total {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.9rem;
+}
+
+.sz-order-modal__total {
+  border-bottom: 0;
+  padding-top: 12px;
+  font-size: 1rem;
+  color: var(--brand-700);
+}
